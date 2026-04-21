@@ -1,3 +1,14 @@
+
+
+
+https://github.com/user-attachments/assets/f66005a1-eb8c-4c87-959f-dd04d92e493b
+
+
+
+
+
+
+
 # AI Automated Content & Trend Platform
 
 This repository contains a full-stack AI platform designed to aggregate, analyze, and extract insights from AI-specific experts and profiles across major social platforms (LinkedIn, X/Twitter, and YouTube). It uses scraping pipelines, local embedding generation, a cloud vector database (Supabase), and an AI reasoning layer (RAG) to provide up-to-date trends and insights for AI professionals.
