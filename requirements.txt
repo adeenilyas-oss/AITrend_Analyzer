@@ -1,0 +1,10 @@
+rank_bm25
+python-dotenv
+requests
+openai
+supabase
+sentence-transformers
+torch
+fastapi
+uvicorn[standard]
+pydantic

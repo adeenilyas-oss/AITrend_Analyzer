@@ -1,0 +1,380 @@
+[
+  {
+    "platform": "linkedin",
+    "source": "andrewyng",
+    "content": "New course: Spec-Driven Development with Coding Agents, built in partnership with JetBrains @jetbrains, and taught by Paul Everitt @paulweveritt.Vibe coding is fast, but often produces code that doesn't match what you asked for. This short course teaches you spec-driven development: write a detailed spec defining what to build, and work with your coding agent to implement it. Many of the best developers already build this way.A spec lets you control large code changes with a few words, preserve context across agent sessions, and stay in control as your project grows in complexity.Skills you'll gain:- Write a detailed specification to define your mission, tech stack, and roadmap, giving your agent the context it needs from the start- Plan, implement, and validate features in iterative loops using a spec as your agent's guide- Apply the same repeatable workflow to both new and legacy codebases- Package your workflow into a portable agent skill that works across agents and IDEsJoin and write specs that keep your coding agent on track!https://lnkd.in/gjyrKre9",
+    "posted_at": "2026-04-16T20:40:39.567668",
+    "url": "https://www.linkedin.com/feed/update/urn:li:activity:post_0"
+  },
+  {
+    "platform": "linkedin",
+    "source": "andrewyng",
+    "content": "New course: Spec-Driven Development with Coding Agents, built in partnership with JetBrains @jetbrains, and taught by Paul Everitt @paulweveritt.Vibe coding is fast, but often produces code that doesn't match what you asked for. This short course teaches you spec-driven development: write a detailed spec defining what to build, and work with your coding agent to implement it. Many of the best developers already build this way.A spec lets you control large code changes with a few words, preserve context across agent sessions, and stay in control as your project grows in complexity.Skills you'll gain:- Write a detailed specification to define your mission, tech stack, and roadmap, giving your agent the context it needs from the start- Plan, implement, and validate features in iterative loops using a spec as your agent's guide- Apply the same repeatable workflow to both new and legacy codebases- Package your workflow into a portable agent skill that works across agents and IDEsJoin and write specs that keep your coding agent on track!https://lnkd.in/gjyrKre9",
+    "posted_at": "2026-04-16T20:40:39.568715",
+    "url": "https://www.linkedin.com/feed/update/urn:li:activity:post_1"
+  },
+  {
+    "platform": "linkedin",
+    "source": "andrewyng",
+    "content": "I'm excited about voice as a UI layer for existing visual applications — where speech and screen update together. This goes well beyond voice-only use cases like call center automation.The barrier has been a hard technical tradeoff: low-latency voice models lack reliability, while agentic pipelines (speech-to-text → LLM → text-to-speech) are intelligent but too slow for conversation.Ashwyn Sharmaand team atVocal Bridge(an AI Fund portfolio company) address this with a dual-agent architecture: a foreground agent for real-time conversation, a background agent for reasoning, guardrails, and tool calls.I used Vocal Bridge to add voice to a math-quiz app I'd built for my daughter; this took less than an hour with Claude Code. She speaks her answers, the app responds verbally and updates the questions and animations on screen.Only a tiny fraction of developers have ever built a voice app. If you'd like to try building one, check out Vocal Bridge for free:https://vocalbridgeai.com",
+    "posted_at": "2026-04-15T20:40:39.569717",
+    "url": "https://www.linkedin.com/feed/update/urn:li:activity:post_6"
+  },
+  {
+    "platform": "linkedin",
+    "source": "andrewyng",
+    "content": "I'm excited about voice as a UI layer for existing visual applications — where speech and screen update together. This goes well beyond voice-only use cases like call center automation.The barrier has been a hard technical tradeoff: low-latency voice models lack reliability, while agentic pipelines (speech-to-text → LLM → text-to-speech) are intelligent but too slow for conversation.Ashwyn Sharmaand team atVocal Bridge(an AI Fund portfolio company) address this with a dual-agent architecture: a foreground agent for real-time conversation, a background agent for reasoning, guardrails, and tool calls.I used Vocal Bridge to add voice to a math-quiz app I'd built for my daughter; this took less than an hour with Claude Code. She speaks her answers, the app responds verbally and updates the questions and animations on screen.Only a tiny fraction of developers have ever built a voice app. If you'd like to try building one, check out Vocal Bridge for free:https://vocalbridgeai.com",
+    "posted_at": "2026-04-15T20:40:39.570720",
+    "url": "https://www.linkedin.com/feed/update/urn:li:activity:post_7"
+  },
+  {
+    "platform": "linkedin",
+    "source": "andrewyng",
+    "content": "​​As AI agents accelerate coding, what is the future of software engineering? Some trends are clear, such as the Product Management Bottleneck, referring to the idea that we are more constrained by deciding what to build rather than the actual building. But many implications, like AI’s impact on the job market, how software teams will be organized, and more, are still being sorted out.The theme of our AI Developer Conference on April 28-29 in San Francisco is The Future of Software Engineering. I look forward to speaking about this topic there, hearing from other speakers on this theme, and chatting with attendees about it. We’re shaping the future, and I hope you will join me there!Among professions, AI is accelerating software engineering most, given the rise of coding agents. According to a new report by Citadel Research, software engineering job postings are rising rapidly. So if software engineering is a harbinger of the impact AI will have on other professions, this expansion of software engineering jobs is encouraging.In software engineering, I see a lot of exciting work ahead to adapt our workflows. It is already clear that: (i) As AI makes coding easier, a lot more people will be doing it. (ii) Writing code by hand and even reading (generated) code is not that important, because we can ask an LLM about the code and operate at a higher level than the raw syntax (although how high we can or should go is rapidly changing). (iii) There will be a lot more custom applications, because now it’s economical to write software for smaller and smaller audiences. (iv) Deciding what to build, more than the actual building, is becoming a bottleneck. (v) The cost of paying down technical debt is decreasing (since AI can refactor for you).At the same time, there are also a lot of open questions for our profession, such as:- In the future, what will be the key skills of a senior software engineer? And for junior levels, what should be the new Computer Science curriculum?- If",
+    "posted_at": "2026-04-14T20:40:39.571717",
+    "url": "https://www.linkedin.com/feed/update/urn:li:activity:post_12"
+  },
+  {
+    "platform": "linkedin",
+    "source": "andrewyng",
+    "content": "​​As AI agents accelerate coding, what is the future of software engineering? Some trends are clear, such as the Product Management Bottleneck, referring to the idea that we are more constrained by deciding what to build rather than the actual building. But many implications, like AI’s impact on the job market, how software teams will be organized, and more, are still being sorted out.The theme of our AI Developer Conference on April 28-29 in San Francisco is The Future of Software Engineering. I look forward to speaking about this topic there, hearing from other speakers on this theme, and chatting with attendees about it. We’re shaping the future, and I hope you will join me there!Among professions, AI is accelerating software engineering most, given the rise of coding agents. According to a new report by Citadel Research, software engineering job postings are rising rapidly. So if software engineering is a harbinger of the impact AI will have on other professions, this expansion of software engineering jobs is encouraging.In software engineering, I see a lot of exciting work ahead to adapt our workflows. It is already clear that: (i) As AI makes coding easier, a lot more people will be doing it. (ii) Writing code by hand and even reading (generated) code is not that important, because we can ask an LLM about the code and operate at a higher level than the raw syntax (although how high we can or should go is rapidly changing). (iii) There will be a lot more custom applications, because now it’s economical to write software for smaller and smaller audiences. (iv) Deciding what to build, more than the actual building, is becoming a bottleneck. (v) The cost of paying down technical debt is decreasing (since AI can refactor for you).At the same time, there are also a lot of open questions for our profession, such as:- In the future, what will be the key skills of a senior software engineer? And for junior levels, what should be the new Computer Science curriculum?- If",
+    "posted_at": "2026-04-14T20:40:39.572676",
+    "url": "https://www.linkedin.com/feed/update/urn:li:activity:post_13"
+  },
+  {
+    "platform": "linkedin",
+    "source": "andrewyng",
+    "content": "New course: Efficient Inference with SGLang: Text and Image Generation, built in partnership with LMSys andRadixArk, and taught byRichard Chen, a Member of Technical Staff at RadixArk.Running LLMs in production is expensive, and much of that cost comes from redundant computation. This short course teaches you to eliminate that waste using SGLang, an open-source inference framework that caches computation already done and reuses it across future requests.When ten users share the same system prompt, SGLang processes it once, not ten times. The speedups compound quickly, especially when there's a lot of shared context across requests.Skills you'll gain:- Implement a KV cache from scratch to eliminate redundant computation within a single request- Scale caching across users and requests with RadixAttention, so shared context is only processed once- Accelerate image generation with diffusion models using SGLang's caching and multi-GPU parallelismJoin and learn to make LLM inference faster and more cost-efficient at scale!https://lnkd.in/gPjhbGKw",
+    "posted_at": "2026-04-11T20:40:39.573673",
+    "url": "https://www.linkedin.com/feed/update/urn:li:activity:post_17"
+  },
+  {
+    "platform": "linkedin",
+    "source": "andrewyng",
+    "content": "New course: Efficient Inference with SGLang: Text and Image Generation, built in partnership with LMSys andRadixArk, and taught byRichard Chen, a Member of Technical Staff at RadixArk.Running LLMs in production is expensive, and much of that cost comes from redundant computation. This short course teaches you to eliminate that waste using SGLang, an open-source inference framework that caches computation already done and reuses it across future requests.When ten users share the same system prompt, SGLang processes it once, not ten times. The speedups compound quickly, especially when there's a lot of shared context across requests.Skills you'll gain:- Implement a KV cache from scratch to eliminate redundant computation within a single request- Scale caching across users and requests with RadixAttention, so shared context is only processed once- Accelerate image generation with diffusion models using SGLang's caching and multi-GPU parallelismJoin and learn to make LLM inference faster and more cost-efficient at scale!https://lnkd.in/gPjhbGKw",
+    "posted_at": "2026-04-11T20:40:39.573673",
+    "url": "https://www.linkedin.com/feed/update/urn:li:activity:post_18"
+  },
+  {
+    "platform": "linkedin",
+    "source": "aravind-srinivas-16051987",
+    "content": "With a Mac Mini and Personal Computer app, you get to have the ambient software-hardware integration running in your home, but accessible on any interface (phone) to invoke.A lot of people wanted AI-native hardware. But what actually matters is a great orchestra conductor. One that orchestrates all devices, apps, models. Continually evolves as you keep using it with better understanding of you and your workflows. And something that you can talk to any interface you like, on *existing* consumer hardware devices (phones, watches, glasses, etc). It feels a lot clearer now.There's still a lot of work to be done on the continual learning / evolution part. As well as moving some subagents (eg: voice dictation, summarizing private data like messages/photos/home sensors) to running locally, agent orchestration loop running locally, etc.But the vision is clear. We will have hybrid local-server compute. We want orchestration. Not fundamentally new device form factors. And the Personal Computer fromPerplexityaims to deliver on this vision. The orchestrator vision.Look forward to an exciting next few months shipping more and more updates! For now, download the Perplexity Mac App and set up your Personal Computer!https://lnkd.in/g4fyajAd",
+    "posted_at": "2026-04-17T20:40:57.331898",
+    "url": "https://www.linkedin.com/feed/update/urn:li:activity:post_0"
+  },
+  {
+    "platform": "linkedin",
+    "source": "aravind-srinivas-16051987",
+    "content": "With a Mac Mini and Personal Computer app, you get to have the ambient software-hardware integration running in your home, but accessible on any interface (phone) to invoke.A lot of people wanted AI-native hardware. But what actually matters is a great orchestra conductor. One that orchestrates all devices, apps, models. Continually evolves as you keep using it with better understanding of you and your workflows. And something that you can talk to any interface you like, on *existing* consumer hardware devices (phones, watches, glasses, etc). It feels a lot clearer now.There's still a lot of work to be done on the continual learning / evolution part. As well as moving some subagents (eg: voice dictation, summarizing private data like messages/photos/home sensors) to running locally, agent orchestration loop running locally, etc.But the vision is clear. We will have hybrid local-server compute. We want orchestration. Not fundamentally new device form factors. And the Personal Computer fromPerplexityaims to deliver on this vision. The orchestrator vision.Look forward to an exciting next few months shipping more and more updates! For now, download the Perplexity Mac App and set up your Personal Computer!https://lnkd.in/g4fyajAd",
+    "posted_at": "2026-04-17T20:40:57.333379",
+    "url": "https://www.linkedin.com/feed/update/urn:li:activity:post_1"
+  },
+  {
+    "platform": "linkedin",
+    "source": "aravind-srinivas-16051987",
+    "content": "Today, we're launching Personal Computer, bringing the power ofPerplexityComputer to your local desktop environment: your local files, apps, browser.This is available to allPerplexityMac App users who are on the Max plan or were already on the waitlist. When paired with a Mac Mini, Personal Computer app turns into an always-on 24*7 digital worker managing your life and business for you, accessible from your iPhone.Sign up here and get started!https://lnkd.in/gVFyZPGW",
+    "posted_at": "2026-04-17T20:40:57.333379",
+    "url": "https://www.linkedin.com/feed/update/urn:li:activity:post_5"
+  },
+  {
+    "platform": "linkedin",
+    "source": "aravind-srinivas-16051987",
+    "content": "Today, we're launching Personal Computer, bringing the power ofPerplexityComputer to your local desktop environment: your local files, apps, browser.This is available to allPerplexityMac App users who are on the Max plan or were already on the waitlist. When paired with a Mac Mini, Personal Computer app turns into an always-on 24*7 digital worker managing your life and business for you, accessible from your iPhone.Sign up here and get started!https://lnkd.in/gVFyZPGW",
+    "posted_at": "2026-04-17T20:40:57.334377",
+    "url": "https://www.linkedin.com/feed/update/urn:li:activity:post_6"
+  },
+  {
+    "platform": "linkedin",
+    "source": "aravind-srinivas-16051987",
+    "content": "The computer is for you.",
+    "posted_at": "2026-04-17T20:40:57.335377",
+    "url": "https://www.linkedin.com/feed/update/urn:li:activity:post_11"
+  },
+  {
+    "platform": "linkedin",
+    "source": "aravind-srinivas-16051987",
+    "content": "The computer is for you.",
+    "posted_at": "2026-04-17T20:40:57.336376",
+    "url": "https://www.linkedin.com/feed/update/urn:li:activity:post_12"
+  },
+  {
+    "platform": "linkedin",
+    "source": "aravind-srinivas-16051987",
+    "content": "Ramp's GTM Team is 47% more productive with Perplexity Enterprise.\"What's powerful about Perplexity is that it works across our entire GTM organization — from product marketing to sales to operations. Everyone uses it because it gives them cited, trustworthy answers in seconds. That's rare for any tool.\" – Michael Manne, Vice President of Sales.With Perplexity, their team frees up hours each week for strategy, customer conversations, and revenue.Read the full case study:https://lnkd.in/gj3nsSVG",
+    "posted_at": "2026-04-15T20:40:57.336376",
+    "url": "https://www.linkedin.com/feed/update/urn:li:activity:post_16"
+  },
+  {
+    "platform": "linkedin",
+    "source": "aravind-srinivas-16051987",
+    "content": "Ramp's GTM Team is 47% more productive with Perplexity Enterprise.\"What's powerful about Perplexity is that it works across our entire GTM organization — from product marketing to sales to operations. Everyone uses it because it gives them cited, trustworthy answers in seconds. That's rare for any tool.\" – Michael Manne, Vice President of Sales.With Perplexity, their team frees up hours each week for strategy, customer conversations, and revenue.Read the full case study:https://lnkd.in/gj3nsSVG",
+    "posted_at": "2026-04-15T20:40:57.337376",
+    "url": "https://www.linkedin.com/feed/update/urn:li:activity:post_17"
+  },
+  {
+    "platform": "linkedin",
+    "source": "aravind-srinivas-16051987",
+    "content": "Perplexitystarted as a small business tool for ourselves. We had 4 people and no revenue with AI at our fingertips.The pivot to Computer is actually a full circle. Founders are using it to grow companies that matter to the economy and their communities.It’s rewarding to see it now powering small businesses and startups in big ways.Perplexity is still a startup. We just 5X’ed revenue from $100M to $500M with only 34% growth in team size. 2x revenue growth in 2026 with same small team.  And we’re just warming up.Everyone here works at a small business, and everything we build is for people who build.",
+    "posted_at": "2026-04-14T20:40:57.338376",
+    "url": "https://www.linkedin.com/feed/update/urn:li:activity:post_22"
+  },
+  {
+    "platform": "linkedin",
+    "source": "aravind-srinivas-16051987",
+    "content": "Perplexitystarted as a small business tool for ourselves. We had 4 people and no revenue with AI at our fingertips.The pivot to Computer is actually a full circle. Founders are using it to grow companies that matter to the economy and their communities.It’s rewarding to see it now powering small businesses and startups in big ways.Perplexity is still a startup. We just 5X’ed revenue from $100M to $500M with only 34% growth in team size. 2x revenue growth in 2026 with same small team.  And we’re just warming up.Everyone here works at a small business, and everything we build is for people who build.",
+    "posted_at": "2026-04-14T20:40:57.339376",
+    "url": "https://www.linkedin.com/feed/update/urn:li:activity:post_23"
+  },
+  {
+    "platform": "linkedin",
+    "source": "aravind-srinivas-16051987",
+    "content": "PerplexityComputer now connects toPlaid, letting you link your bank accounts, credit cards, loans and spending details. This lets you run Computer as your personal CFO that can keep track of your expenses and manage budgets, investment portfolio and your net worth.https://lnkd.in/eZXasH5h",
+    "posted_at": "2026-04-11T20:40:57.340376",
+    "url": "https://www.linkedin.com/feed/update/urn:li:activity:post_27"
+  },
+  {
+    "platform": "linkedin",
+    "source": "aravind-srinivas-16051987",
+    "content": "PerplexityComputer now connects toPlaid, letting you link your bank accounts, credit cards, loans and spending details. This lets you run Computer as your personal CFO that can keep track of your expenses and manage budgets, investment portfolio and your net worth.https://lnkd.in/eZXasH5h",
+    "posted_at": "2026-04-11T20:40:57.341380",
+    "url": "https://www.linkedin.com/feed/update/urn:li:activity:post_28"
+  },
+  {
+    "platform": "linkedin",
+    "source": "aravind-srinivas-16051987",
+    "content": "PerplexityComputer now connects toPlaid, letting you link your bank accounts, credit cards, loans and spending details. This lets you run Computer as your personal CFO that can keep track of your expenses and manage budgets, investment portfolio and your net worth.https://lnkd.in/eZXasH5h",
+    "posted_at": "2026-04-18T15:40:57.342381",
+    "url": "https://www.linkedin.com/feed/update/urn:li:activity:post_30"
+  },
+  {
+    "platform": "linkedin",
+    "source": "aravind-srinivas-16051987",
+    "content": "No one knows this: Perplexity Computer has a workflow called Final Pass [https://lnkd.in/gBAcW5DY], which uses 5+ best AI models that check your deck or memo line-by-line.We use it across board memos, sales presentations, and models to catch inconsistent numbers to narrative violations (e.g. bullet point said X when numbers and chart says Y).Literally takes 2 hours of scrubbing down to 5 minutes.",
+    "posted_at": "2026-04-13T20:40:57.346377",
+    "url": "https://www.linkedin.com/feed/update/urn:li:activity:post_60"
+  },
+  {
+    "platform": "linkedin",
+    "source": "lexfridman",
+    "content": "Here's my conversation with historian Lars Brownworth all about the Vikings, from the start of the Vikings Age to the conquest of Europe and beyond. This was an epic & mind-blowing conversation.https://lnkd.in/guKQftq2",
+    "posted_at": "2026-04-11T20:41:28.562351",
+    "url": "https://www.linkedin.com/feed/update/urn:li:activity:post_0"
+  },
+  {
+    "platform": "linkedin",
+    "source": "lexfridman",
+    "content": "Here's my conversation with historian Lars Brownworth all about the Vikings, from the start of the Vikings Age to the conquest of Europe and beyond. This was an epic & mind-blowing conversation.https://lnkd.in/guKQftq2",
+    "posted_at": "2026-04-11T20:41:28.563313",
+    "url": "https://www.linkedin.com/feed/update/urn:li:activity:post_1"
+  },
+  {
+    "platform": "linkedin",
+    "source": "lexfridman",
+    "content": "This life is fucking amazing. I'm so grateful to be alive, with all of you on this miracle of a planet.Oh and I'm sorry if I fuck things up sometimes. I'm a flawed human. But I promise to do whatever I can to try to add some more understanding and love to this world.After the world leader convos I get attacked intensely by all sides, and many disparate online communities. It has led to some really low points for me mentally. But I don't matter. I'm listening. I'll do better. And I'll try to find the strength to do more of them, always with rigor and backbone, seeking to truly understand. And despite accusations, I do extremely high amounts of research, sometimes 100+ hours for a conversation. Ask many of my previous guests. But when I come to the table, I put all that aside, and make it all about the other person. I don't ever try to sound smart. I know the vastness of my ignorance. But I'm trying. Sometimes I do fuck up and sound like a douche, or do something incredibly cringe. And I hate myself right after. But I'd rather fail and embarrass myself a million times, than not do what my heart says is right.And besides world leaders, historians, CEOs, engineers, etc, this year I want to travel the world and talk to a lot more everyday people on and off the mic. This is something I've wanted to do for a long time.Anyway this is written while on I'm on a 10 mile run, probably procrastinating, since to type I have to walk and not run 🤣But I did just get stopped by a super smart and kind girl who works at a humanoid robotics company here. And she asked if she can give me a hug to thank me for being me. Sometimes the universe sends you a message that even a dumb dude like me can almost hear. I really needed that today. Thank you for the hug and the kindness  🙏  I'm just hoping she was real and I didn't just imagine that 🤣 Then again if I went full crazy might as well enjoy it!Back to the run. I love you all ❤️",
+    "posted_at": "2026-04-11T20:41:28.563313",
+    "url": "https://www.linkedin.com/feed/update/urn:li:activity:post_5"
+  },
+  {
+    "platform": "linkedin",
+    "source": "lexfridman",
+    "content": "This life is fucking amazing. I'm so grateful to be alive, with all of you on this miracle of a planet.Oh and I'm sorry if I fuck things up sometimes. I'm a flawed human. But I promise to do whatever I can to try to add some more understanding and love to this world.After the world leader convos I get attacked intensely by all sides, and many disparate online communities. It has led to some really low points for me mentally. But I don't matter. I'm listening. I'll do better. And I'll try to find the strength to do more of them, always with rigor and backbone, seeking to truly understand. And despite accusations, I do extremely high amounts of research, sometimes 100+ hours for a conversation. Ask many of my previous guests. But when I come to the table, I put all that aside, and make it all about the other person. I don't ever try to sound smart. I know the vastness of my ignorance. But I'm trying. Sometimes I do fuck up and sound like a douche, or do something incredibly cringe. And I hate myself right after. But I'd rather fail and embarrass myself a million times, than not do what my heart says is right.And besides world leaders, historians, CEOs, engineers, etc, this year I want to travel the world and talk to a lot more everyday people on and off the mic. This is something I've wanted to do for a long time.Anyway this is written while on I'm on a 10 mile run, probably procrastinating, since to type I have to walk and not run 🤣But I did just get stopped by a super smart and kind girl who works at a humanoid robotics company here. And she asked if she can give me a hug to thank me for being me. Sometimes the universe sends you a message that even a dumb dude like me can almost hear. I really needed that today. Thank you for the hug and the kindness  🙏  I'm just hoping she was real and I didn't just imagine that 🤣 Then again if I went full crazy might as well enjoy it!Back to the run. I love you all ❤️",
+    "posted_at": "2026-04-11T20:41:28.564352",
+    "url": "https://www.linkedin.com/feed/update/urn:li:activity:post_6"
+  },
+  {
+    "platform": "linkedin",
+    "source": "yann-lecun",
+    "content": "Hey all, now that I got your attention with my last post on our launch of BADAS 2.0, check out this video. If you clicked through some of the links I shared in the last post, you may have seen it already.As I wrote in response to one of the comments I received: BADAS 2.0's V-JEPA2 based architecture coupled with the uniqueness ofNexar Inc.'s data (ie, long-tail events at scale) is an incredibly powerful combination, ready to disrupt Physical AI.BADAS 2.0's performance on tasks such as collision anticipation and risk assessment is state-of-the-art. On top of that, because of its architecture, the model generalizes remarkably well to new domains, beyond driving. Last but not least, BADAS 2.0 scales across edge and cloud beautifully.We are also adding a slew of new features, including in particular BADAS-Reason, a fine-tuned VLM that generates natural language explanations of each hazard.Remember to check it out yourself. Link below in first comment. Happy BADASsing!",
+    "posted_at": "2026-04-18T04:41:44.916284",
+    "url": "https://www.linkedin.com/feed/update/urn:li:activity:post_0"
+  },
+  {
+    "platform": "linkedin",
+    "source": "yann-lecun",
+    "content": "Hey all, now that I got your attention with my last post on our launch of BADAS 2.0, check out this video. If you clicked through some of the links I shared in the last post, you may have seen it already.As I wrote in response to one of the comments I received: BADAS 2.0's V-JEPA2 based architecture coupled with the uniqueness ofNexar Inc.'s data (ie, long-tail events at scale) is an incredibly powerful combination, ready to disrupt Physical AI.BADAS 2.0's performance on tasks such as collision anticipation and risk assessment is state-of-the-art. On top of that, because of its architecture, the model generalizes remarkably well to new domains, beyond driving. Last but not least, BADAS 2.0 scales across edge and cloud beautifully.We are also adding a slew of new features, including in particular BADAS-Reason, a fine-tuned VLM that generates natural language explanations of each hazard.Remember to check it out yourself. Link below in first comment. Happy BADASsing!",
+    "posted_at": "2026-04-18T04:41:44.917309",
+    "url": "https://www.linkedin.com/feed/update/urn:li:activity:post_1"
+  },
+  {
+    "platform": "linkedin",
+    "source": "yann-lecun",
+    "content": "What a week to be in Paris.It started at the intersection of history and innovation, a VIP dinner at the Château de Versailles to kick offParis Blockchain Week. Being in such a historic venue while having conversations about the future of digital assets made the experience all the more surreal. Coming in relatively unfamiliar with the sector, I left genuinely impressed by the depth of what’s being built in the decentralized finance space.I also had the privilege of interviewing speakers, including a conversation I found particularly energizing: the convergence of AI and digital assets. Both ecosystems are moving fast, and their overlap is only getting more interesting.Now onto the next chapter:RAISE Summit, returning once again to the Carrousel du Louvre on July 8–9.As Europe’s fastest-growing AI event, with 9,000+ attendees, 350 speakers, and over 80% C-level and senior decision-makers, RAISE stands out as one of the continent’s most influential AI gatherings, not just for ideas, but for execution. Its focus on enterprise adoption, real-world impact, and high-value deal-making creates something rare: intimacy at scale.This year’s lineup speaks for itself:Mark Cuban,Yann LeCun,Vlad Tenev, alongside speakers from leading organizations across the tech ecosystem.This edition also marks the launch ofMACHINA Summit, Europe’s leading event dedicated to Physical AI, taking place on July 7 at Station F, as well as the invitation-only CxO Summit, a private forum for Fortune 1000 executives to benchmark AI strategies, navigate governance challenges, and build partnerships away from the main stage.I’m truly excited to be part of a global platform bringing together international leaders to shape the future of AI.Feel free to reach out if you have any questions about the events!www.raisesummit.com",
+    "posted_at": "2026-04-18T01:41:44.918309",
+    "url": "https://www.linkedin.com/feed/update/urn:li:activity:post_6"
+  },
+  {
+    "platform": "linkedin",
+    "source": "yann-lecun",
+    "content": "What a week to be in Paris.It started at the intersection of history and innovation, a VIP dinner at the Château de Versailles to kick offParis Blockchain Week. Being in such a historic venue while having conversations about the future of digital assets made the experience all the more surreal. Coming in relatively unfamiliar with the sector, I left genuinely impressed by the depth of what’s being built in the decentralized finance space.I also had the privilege of interviewing speakers, including a conversation I found particularly energizing: the convergence of AI and digital assets. Both ecosystems are moving fast, and their overlap is only getting more interesting.Now onto the next chapter:RAISE Summit, returning once again to the Carrousel du Louvre on July 8–9.As Europe’s fastest-growing AI event, with 9,000+ attendees, 350 speakers, and over 80% C-level and senior decision-makers, RAISE stands out as one of the continent’s most influential AI gatherings, not just for ideas, but for execution. Its focus on enterprise adoption, real-world impact, and high-value deal-making creates something rare: intimacy at scale.This year’s lineup speaks for itself:Mark Cuban,Yann LeCun,Vlad Tenev, alongside speakers from leading organizations across the tech ecosystem.This edition also marks the launch ofMACHINA Summit, Europe’s leading event dedicated to Physical AI, taking place on July 7 at Station F, as well as the invitation-only CxO Summit, a private forum for Fortune 1000 executives to benchmark AI strategies, navigate governance challenges, and build partnerships away from the main stage.I’m truly excited to be part of a global platform bringing together international leaders to shape the future of AI.Feel free to reach out if you have any questions about the events!www.raisesummit.com",
+    "posted_at": "2026-04-18T01:41:44.919308",
+    "url": "https://www.linkedin.com/feed/update/urn:li:activity:post_7"
+  },
+  {
+    "platform": "linkedin",
+    "source": "yann-lecun",
+    "content": "So far, I've ignored this kind of non-sense. But enough is enough.One should get one's facts straight before throwing vitriol at people's character.- I did not \"invent\" world models, and neither did Jürgen.- I have certainly promoted the idea but never claimed to have invented it.- Jürgen has claimed to have invented the idea, but he did not.- The concept of world model for planning is older than both me and Jürgen and was formulated by optimal control theorists in the late 1950s and early 1960s.- I actually have a slide about this piece of history in my Brown lecture (see slide 24 here:https://lnkd.in/ezFG5422)- The standard 1975 textbook by Bryson and Ho \"Applied Optimal Control\" explains all of this in details.- By the way, this is the community that \"invented\" backprop. The so-called \"adjoint state method\" for planning is identical to backprop, and to backprop through time for recurrent nets.- Procedure to dynamically adapt world model parameters were invented by optimal control theorists in the 1970s (e.g. the IDCOM procedure for system identification and control).- The use of a differentiable neural net model of the world (or any system) to train a controller by backprop goes back (at least) to an IJCNN 1990 paper by Nguyen and Widrow. This predates any work Jürgen did on the topic.- I have been publicly advocating the use of world models for planning since at least 2015, particularly in my 2016 NIPS keynote (see slide 34 here:https://lnkd.in/eV9gnh-R)- The papers I published in 2016 were about self-supervised learning from video, because that's an essential component of world models (e.g.https://lnkd.in/etDiBDKSpublished at ICLR).- I had papers on world model-based planning in 2017 (https://lnkd.in/efyMzFtz) and January 2019 (https://lnkd.in/erHBrJjmpublished at ICLR 2019).- The 2018 paper by Ha and Schmidhuber is ok, but does not introduce any new concept beyond [Nguyen and Widrow 1990), other than the name \"world model\" in the title.- The real question is N",
+    "posted_at": "2026-04-18T03:41:44.920310",
+    "url": "https://www.linkedin.com/feed/update/urn:li:activity:7450652115112296448/"
+  },
+  {
+    "platform": "linkedin",
+    "source": "yann-lecun",
+    "content": "Great to spend value time withKarim Beguir,Yann LeCunandAntoine Blondeauat the Paris offices ofAiCapital.aiandOrson.aiThe conversation? Where AI goes next with Agentic and beyond LLM for real-world and companies impact.The best builders don't come from one place. Karim proved it (AiCapital was an early investor in InstaDeep which was later sold to BioNTech for $700M) and Yann is proving it with AMI. Antoine and theAICapital.aiteam are shaping and investing in the next wave.How do you see the next wave of AI ?subscribe to receive my insights — 👉https://lnkd.in/ei7qnbCY",
+    "posted_at": "2026-04-17T20:41:44.923275",
+    "url": "https://www.linkedin.com/feed/update/urn:li:activity:post_19"
+  },
+  {
+    "platform": "linkedin",
+    "source": "yann-lecun",
+    "content": "Great to spend value time withKarim Beguir,Yann LeCunandAntoine Blondeauat the Paris offices ofAiCapital.aiandOrson.aiThe conversation? Where AI goes next with Agentic and beyond LLM for real-world and companies impact.The best builders don't come from one place. Karim proved it (AiCapital was an early investor in InstaDeep which was later sold to BioNTech for $700M) and Yann is proving it with AMI. Antoine and theAICapital.aiteam are shaping and investing in the next wave.How do you see the next wave of AI ?subscribe to receive my insights — 👉https://lnkd.in/ei7qnbCY",
+    "posted_at": "2026-04-17T20:41:44.924279",
+    "url": "https://www.linkedin.com/feed/update/urn:li:activity:post_20"
+  },
+  {
+    "platform": "linkedin",
+    "source": "yann-lecun",
+    "content": "Ca y est, on connait désormais le programme et les speakers deVivaTech2026 édition 10 ième anniversaire... Et c’est énorme!Cette édition anniversaire, c'est :📐 +30% de surface : 70 000 m² d'innovation à la Porte de Versailles. Une édition qui monte en puissance pour accueillir toujours plus d'opportunités.🚀 15 000 startups et 4 200 exposants, un écosystème exceptionnel réuni en un seul lieu pour connecter, inspirer et faire avancer la tech mondiale.🌍 L'Allemagne est le pays de l'année, avec la participation de grandes marques comme Allianz, SAP, Siemens, Zalando et plus de 200 startups innovantes. Un signal fort pour la coopération technologique européenne 🇪🇺🏆 Les VivaTechBloombergAwards lancent 7 prix inédits pour célébrer ceux qui ne se contentent pas de réussir dans la tech, mais qui la construisent pour demain.🎪 Le Festival VivaTech, le samedi, ouvre grand les portes au grand public : influenceurs, hackathon IA et expériences immersives pour rendre la tech accessible à toutes et tous.🗼 Dimanche 14 juin sur les Champs-Élysées : robots, démos live et innovations en plein cœur de Paris pour ce qui s'annonce comme la plus grande démonstration tech au monde.🤯 Et pour finir en beauté : une expérience inédite de communication humain-robot, à la frontière entre science et futur.Les speakers ? Ils sont icihttps://lnkd.in/dBB6uA4net le casting est très impressionnant!Yann LeCunRodolphe SaadéLéon MarchandHenna VirkkunenChristel HeydemannRoland BuschCameron Fink....😯La Greentech 🌱 sera évidement à l’honneur😃, comme de nombreux autres thèmes stratégiques d’aujourd’hui… et de demain! 👉🏼https://lnkd.in/dsENarRJJ’ai la chance  d’être ambassadeur de cette 10ème édition de VivaTech : vous pouvez bénéficier de -20% sur votre pass icihttps://lnkd.in/d2ja8znHavec le code MORGANN20On s'y retrouve avec plaisir du 17 au 20 juin pour un café ou un RDV! 😉E=MC2 ConsultingFrançois BitouzetCaroline RoulletCharlotte ChodyniaJulie HuguetLa French TechEmilie MercadalLa French Tech Aix-Marseill",
+    "posted_at": "2026-04-16T20:41:44.925313",
+    "url": "https://www.linkedin.com/feed/update/urn:li:activity:post_25"
+  },
+  {
+    "platform": "linkedin",
+    "source": "yann-lecun",
+    "content": "Ca y est, on connait désormais le programme et les speakers deVivaTech2026 édition 10 ième anniversaire... Et c’est énorme!Cette édition anniversaire, c'est :📐 +30% de surface : 70 000 m² d'innovation à la Porte de Versailles. Une édition qui monte en puissance pour accueillir toujours plus d'opportunités.🚀 15 000 startups et 4 200 exposants, un écosystème exceptionnel réuni en un seul lieu pour connecter, inspirer et faire avancer la tech mondiale.🌍 L'Allemagne est le pays de l'année, avec la participation de grandes marques comme Allianz, SAP, Siemens, Zalando et plus de 200 startups innovantes. Un signal fort pour la coopération technologique européenne 🇪🇺🏆 Les VivaTechBloombergAwards lancent 7 prix inédits pour célébrer ceux qui ne se contentent pas de réussir dans la tech, mais qui la construisent pour demain.🎪 Le Festival VivaTech, le samedi, ouvre grand les portes au grand public : influenceurs, hackathon IA et expériences immersives pour rendre la tech accessible à toutes et tous.🗼 Dimanche 14 juin sur les Champs-Élysées : robots, démos live et innovations en plein cœur de Paris pour ce qui s'annonce comme la plus grande démonstration tech au monde.🤯 Et pour finir en beauté : une expérience inédite de communication humain-robot, à la frontière entre science et futur.Les speakers ? Ils sont icihttps://lnkd.in/dBB6uA4net le casting est très impressionnant!Yann LeCunRodolphe SaadéLéon MarchandHenna VirkkunenChristel HeydemannRoland BuschCameron Fink....😯La Greentech 🌱 sera évidement à l’honneur😃, comme de nombreux autres thèmes stratégiques d’aujourd’hui… et de demain! 👉🏼https://lnkd.in/dsENarRJJ’ai la chance  d’être ambassadeur de cette 10ème édition de VivaTech : vous pouvez bénéficier de -20% sur votre pass icihttps://lnkd.in/d2ja8znHavec le code MORGANN20On s'y retrouve avec plaisir du 17 au 20 juin pour un café ou un RDV! 😉E=MC2 ConsultingFrançois BitouzetCaroline RoulletCharlotte ChodyniaJulie HuguetLa French TechEmilie MercadalLa French Tech Aix-Marseill",
+    "posted_at": "2026-04-16T20:41:44.926307",
+    "url": "https://www.linkedin.com/feed/update/urn:li:activity:post_26"
+  },
+  {
+    "platform": "linkedin",
+    "source": "yann-lecun",
+    "content": "AMI - Advanced Machine IntelligenceCEOAlex LeBrunin Forbes' AI 50 Brink List.https://lnkd.in/eNxWWg9T",
+    "posted_at": "2026-04-17T21:41:44.928311",
+    "url": "https://www.linkedin.com/feed/update/urn:li:activity:post_31"
+  },
+  {
+    "platform": "linkedin",
+    "source": "yann-lecun",
+    "content": "AMI - Advanced Machine IntelligenceCEOAlex LeBrunin Forbes' AI 50 Brink List.https://lnkd.in/eNxWWg9T",
+    "posted_at": "2026-04-17T21:41:44.928311",
+    "url": "https://www.linkedin.com/feed/update/urn:li:activity:post_32"
+  },
+  {
+    "platform": "linkedin",
+    "source": "yann-lecun",
+    "content": "Congrats Luc and team!",
+    "posted_at": "2026-04-16T20:41:44.929365",
+    "url": "https://www.linkedin.com/feed/update/urn:li:activity:7450529513517715457/"
+  },
+  {
+    "platform": "linkedin",
+    "source": "yann-lecun",
+    "content": "BADAS 2.0: new collision prediction system from Nexar.It's based on V-JEPA 2!!JEPA is going to save lives.",
+    "posted_at": "2026-04-16T20:41:44.931413",
+    "url": "https://www.linkedin.com/feed/update/urn:li:activity:7450519797198606337/"
+  },
+  {
+    "platform": "linkedin",
+    "source": "yann-lecun",
+    "content": "Je suis très heureux de contribuer à cette initiative !🧠 Digital Brain Project : 5 Millions pour financer des équipes internationales dédiées au développement de modèles open source du cerveau humain pour la science et la médecine.➡️ Postulez ici pour rejoindre le projet :https://lnkd.in/e3_CwVxj",
+    "posted_at": "2026-04-15T20:41:44.933413",
+    "url": "https://www.linkedin.com/feed/update/urn:li:activity:7450106340502458368/"
+  },
+  {
+    "platform": "linkedin",
+    "source": "yann-lecun",
+    "content": "Awesome essay by former Bell Labs colleagueRoberto Pieraccinion the historical failures of large companies with top research lab to pick up on promising innovations.Industry keeps making the same mistake: investing in research, getting very promising results, and failing to see the commercial opportunity or failing to invest in product development.Technology transfer is, and always will be, a struggle of every day.",
+    "posted_at": "2026-04-11T20:41:44.935416",
+    "url": "https://www.linkedin.com/feed/update/urn:li:activity:7448309120404955136/"
+  },
+  {
+    "platform": "linkedin",
+    "source": "yann-lecun",
+    "content": "🇫🇷🤝🇸🇬 Great exchange withMin Lin, Head ofAMI - Advanced Machine IntelligenceLabs SingaporeAMI - Advanced Machine IntelligenceLabs — co-founded by French AI pioneerYann LeCun— is expanding in Singapore, further anchoring the city-state within leading global AI ecosystems.💡 Dedicated to building next-generation intelligent systems capable of understanding the world, AMI Labs reflects the growing ambition around applied AI in the region.⚡ We discussed its development trajectory, as Singapore positions itself as a key hub for applied AI.🌐 This momentum echoes the Singapore–France Roadmap on Deepening Cooperation in the Digital Domain agreed during the Presidential visit last May, opening concrete avenues for France-Singapore digital cooperation.Embassy of France in Singapore,Direction générale du Trésor,Adeline-Lise KHOV,Fouad Larhrib,Sylvain Naulin,Marie-Pauline Girin",
+    "posted_at": "2026-04-11T20:41:44.937416",
+    "url": "https://www.linkedin.com/feed/update/urn:li:activity:post_70"
+  },
+  {
+    "platform": "linkedin",
+    "source": "yann-lecun",
+    "content": "🇫🇷🤝🇸🇬 Great exchange withMin Lin, Head ofAMI - Advanced Machine IntelligenceLabs SingaporeAMI - Advanced Machine IntelligenceLabs — co-founded by French AI pioneerYann LeCun— is expanding in Singapore, further anchoring the city-state within leading global AI ecosystems.💡 Dedicated to building next-generation intelligent systems capable of understanding the world, AMI Labs reflects the growing ambition around applied AI in the region.⚡ We discussed its development trajectory, as Singapore positions itself as a key hub for applied AI.🌐 This momentum echoes the Singapore–France Roadmap on Deepening Cooperation in the Digital Domain agreed during the Presidential visit last May, opening concrete avenues for France-Singapore digital cooperation.Embassy of France in Singapore,Direction générale du Trésor,Adeline-Lise KHOV,Fouad Larhrib,Sylvain Naulin,Marie-Pauline Girin",
+    "posted_at": "2026-04-11T20:41:44.938791",
+    "url": "https://www.linkedin.com/feed/update/urn:li:activity:post_71"
+  },
+  {
+    "platform": "linkedin",
+    "source": "yann-lecun",
+    "content": "TAPESTRY: a Multinational Foundation Model that gives you both (a) frontier performance and (b) sovereignty—national, socio-cultural, and industrial.Both excited and inspired to collaborate withYann LeCun,Anthony J. Annunziataand many others (to be announced) in government, industry, and academia from France, Switzerland, Japan, India, South Korea, the US, the UAE, Viet Nam, and more who share a common vision on this incredibly worthwhile effort.See you in Paris!CcJeff DeanClément FarabetAgata FerrettiJose M. Plehn, Ph.D.Joseph SpisakRob ShermanAnnie HaVinh LuongQuoc V. LeMitch TsudaYoung-Sup JooBrian KooHung BuiHung TranThao GriffithsEric XingQi L.Kai-Fu Lee",
+    "posted_at": "2026-04-11T20:41:44.940096",
+    "url": "https://www.linkedin.com/feed/update/urn:li:activity:7447361181645869056/"
+  },
+  {
+    "platform": "linkedin",
+    "source": "yann-lecun",
+    "content": "How Europe and UK can avoid being left in the dust on tech - my By Invitation piece inThe Economist. Where there’s a will there’s a way…Read the full article:https://lnkd.in/eTNWinx4",
+    "posted_at": "2026-04-11T20:41:44.943121",
+    "url": "https://www.linkedin.com/feed/update/urn:li:activity:post_83"
+  },
+  {
+    "platform": "linkedin",
+    "source": "yann-lecun",
+    "content": "How Europe and UK can avoid being left in the dust on tech - my By Invitation piece inThe Economist. Where there’s a will there’s a way…Read the full article:https://lnkd.in/eTNWinx4",
+    "posted_at": "2026-04-11T20:41:44.944365",
+    "url": "https://www.linkedin.com/feed/update/urn:li:activity:post_84"
+  },
+  {
+    "platform": "linkedin",
+    "source": "yann-lecun",
+    "content": "We were honored to welcomeYann LeCunto ORFE yesterday for his talk, World Models: Enabling the Next AI Revolution.Yann, former VP & Chief AI Scientist at Meta and current Executive Chairman of AMI, brought invaluable perspective to our students, faculty, and staff. As one of the most influential figures in modern AI, whose research has helped lay the groundwork for the field as we know it today. His insights on the future of artificial intelligence sparked meaningful conversation and inspiration across the Princeton community.",
+    "posted_at": "2026-04-11T20:41:44.949662",
+    "url": "https://www.linkedin.com/feed/update/urn:li:activity:post_102"
+  },
+  {
+    "platform": "linkedin",
+    "source": "yann-lecun",
+    "content": "We were honored to welcomeYann LeCunto ORFE yesterday for his talk, World Models: Enabling the Next AI Revolution.Yann, former VP & Chief AI Scientist at Meta and current Executive Chairman of AMI, brought invaluable perspective to our students, faculty, and staff. As one of the most influential figures in modern AI, whose research has helped lay the groundwork for the field as we know it today. His insights on the future of artificial intelligence sparked meaningful conversation and inspiration across the Princeton community.",
+    "posted_at": "2026-04-11T20:41:44.950659",
+    "url": "https://www.linkedin.com/feed/update/urn:li:activity:post_103"
+  },
+  {
+    "platform": "linkedin",
+    "source": "yann-lecun",
+    "content": "Turing Award winnerYann LeCunjoins as Chief Science Advisor toThe AI Allianceand Project Tapestry, a new open-source platform designed to enable globally federated development of frontier open models while preserving sovereignty, local control, and long-term independence.hashtag#aihashtag#opensourceaihashtag#frontiermodelshashtag#aiengineeringhashtag#aialliancehashtag#sovereignaihashtag#federatedlearninghashtag#ProjectTapestryhashtag#opensource",
+    "posted_at": "2026-04-11T20:41:44.951660",
+    "url": "https://www.linkedin.com/feed/update/urn:li:activity:post_108"
+  },
+  {
+    "platform": "linkedin",
+    "source": "yann-lecun",
+    "content": "Turing Award winnerYann LeCunjoins as Chief Science Advisor toThe AI Allianceand Project Tapestry, a new open-source platform designed to enable globally federated development of frontier open models while preserving sovereignty, local control, and long-term independence.hashtag#aihashtag#opensourceaihashtag#frontiermodelshashtag#aiengineeringhashtag#aialliancehashtag#sovereignaihashtag#federatedlearninghashtag#ProjectTapestryhashtag#opensource",
+    "posted_at": "2026-04-11T20:41:44.952661",
+    "url": "https://www.linkedin.com/feed/update/urn:li:activity:post_109"
+  },
+  {
+    "platform": "linkedin",
+    "source": "yann-lecun",
+    "content": "Today we're releasing Muse Spark, the first model from MSL. Nine months ago we rebuilt our AI stack from scratch. New infrastructure, new architecture, new data pipelines. Muse Spark is the result of that work, and now it powers Meta AI.Muse Spark is a natively multimodal reasoning model with support for tool-use, visual chain of thought, & multi-agent orchestration. It's the most powerful model that Meta has released. Through its training process, we saw predictable scaling across pretraining, RL, & test-time reasoning.",
+    "posted_at": "2026-04-11T20:41:44.953662",
+    "url": "https://www.linkedin.com/feed/update/urn:li:activity:post_113"
+  },
+  {
+    "platform": "linkedin",
+    "source": "yann-lecun",
+    "content": "Today we're releasing Muse Spark, the first model from MSL. Nine months ago we rebuilt our AI stack from scratch. New infrastructure, new architecture, new data pipelines. Muse Spark is the result of that work, and now it powers Meta AI.Muse Spark is a natively multimodal reasoning model with support for tool-use, visual chain of thought, & multi-agent orchestration. It's the most powerful model that Meta has released. Through its training process, we saw predictable scaling across pretraining, RL, & test-time reasoning.",
+    "posted_at": "2026-04-11T20:41:44.954666",
+    "url": "https://www.linkedin.com/feed/update/urn:li:activity:post_114"
+  },
+  {
+    "platform": "linkedin",
+    "source": "yann-lecun",
+    "content": "Introducing Muse Spark, the first in the Muse family of models developed by Meta Superintelligence Labs.Muse Spark is a natively multimodal reasoning model with support for tool-use, visual chain of thought, and multi-agent orchestration. It is the first step on our scaling ladder and the first product of a ground-up overhaul of our AI efforts.Muse Spark offers competitive performance in multimodal perception, reasoning, health, and agentic tasks. With larger models in development, these results demonstrate that our stack is scaling effectively.A few highlights:1️⃣ Contemplating Mode: This orchestrates multiple agents to reason in parallel, achieving 58% on Humanity's Last Exam and 38% on Frontier Science Research. This allows Muse Spark to compete with the extreme reasoning modes of frontier models such as Gemini Deep Think and GPT Pro. Contemplating mode will roll out gradually inmeta.ai.2️⃣ Multimodal: Built from the ground up to integrate visual information across domains and tools. It achieves strong performance on visual STEM questions, entity recognition, and localization, enabling interactive experiences like creating fun minigames or troubleshooting your home appliances with dynamic annotations.3️⃣ Health: One major application of personal superintelligence is to help people learn about their health. We collaborated with 1,000+ physicians to curate training data that enables more factual and comprehensive responses. Muse Spark can generate interactive displays that unpack and explain health information such as nutritional content or muscles activated during exercise.4️⃣ Scaling: We rebuilt our pretraining stack with improvements to model architecture, optimization, and data curation,  reaching the same capabilities with over an order of magnitude less compute than Llama 4 Maverick. After pretraining, our RL stack delivers smooth, predictable gains that generalize to held-out evaluations.Muse Spark is available today atmeta.aiand the Meta AI app. We’re also ",
+    "posted_at": "2026-04-11T20:41:44.955661",
+    "url": "https://www.linkedin.com/feed/update/urn:li:activity:post_119"
+  },
+  {
+    "platform": "linkedin",
+    "source": "yann-lecun",
+    "content": "Introducing Muse Spark, the first in the Muse family of models developed by Meta Superintelligence Labs.Muse Spark is a natively multimodal reasoning model with support for tool-use, visual chain of thought, and multi-agent orchestration. It is the first step on our scaling ladder and the first product of a ground-up overhaul of our AI efforts.Muse Spark offers competitive performance in multimodal perception, reasoning, health, and agentic tasks. With larger models in development, these results demonstrate that our stack is scaling effectively.A few highlights:1️⃣ Contemplating Mode: This orchestrates multiple agents to reason in parallel, achieving 58% on Humanity's Last Exam and 38% on Frontier Science Research. This allows Muse Spark to compete with the extreme reasoning modes of frontier models such as Gemini Deep Think and GPT Pro. Contemplating mode will roll out gradually inmeta.ai.2️⃣ Multimodal: Built from the ground up to integrate visual information across domains and tools. It achieves strong performance on visual STEM questions, entity recognition, and localization, enabling interactive experiences like creating fun minigames or troubleshooting your home appliances with dynamic annotations.3️⃣ Health: One major application of personal superintelligence is to help people learn about their health. We collaborated with 1,000+ physicians to curate training data that enables more factual and comprehensive responses. Muse Spark can generate interactive displays that unpack and explain health information such as nutritional content or muscles activated during exercise.4️⃣ Scaling: We rebuilt our pretraining stack with improvements to model architecture, optimization, and data curation,  reaching the same capabilities with over an order of magnitude less compute than Llama 4 Maverick. After pretraining, our RL stack delivers smooth, predictable gains that generalize to held-out evaluations.Muse Spark is available today atmeta.aiand the Meta AI app. We’re also ",
+    "posted_at": "2026-04-11T20:41:44.956661",
+    "url": "https://www.linkedin.com/feed/update/urn:li:activity:post_120"
+  }
+]
